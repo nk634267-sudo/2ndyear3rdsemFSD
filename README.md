@@ -73,3 +73,4 @@ npm start
 - `src/form.html` - Student Registration System frontend
 - `javascriptrevision.html` - JavaScript fundamentals practice page
 - `practiceforexam.html` - Online Shopping Company practice layout
+- `if/DOM.html` - DOM button click manipulation demo
