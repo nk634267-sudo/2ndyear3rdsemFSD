@@ -1,3 +1,4 @@
+// if/function.js: Function declarations and function expressions in JavaScript.
 function add(x, y){
     return x + y;
 }
