@@ -1,3 +1,4 @@
+// exp4.js: Simple JSON HTTP API supporting GET requests for an items list.
 const http = require('http');
 
 let items=['Apple' , 'Banana'];
