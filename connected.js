@@ -1,3 +1,4 @@
+// connected.js: Node.js HTTP server parsing URL paths and query parameters.
 const http = require('http');
 const url = require('url');
 const PORT = 3000;
