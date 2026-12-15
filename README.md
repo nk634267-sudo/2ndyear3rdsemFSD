@@ -57,3 +57,4 @@ npm start
 - `experiment3.js` - Routing server using the WHATWG `URL` API
 - `exp4.js` - JSON items API server
 - `revision.js` - Basic HTTP root route server
+- `server.js` - Combined EventEmitter, `fs` CRUD, HTTP API, and timer demo server
