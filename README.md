@@ -22,3 +22,4 @@ npm start
 - `Basics.js` - Equality operators (`==` vs `===`), string coercion, and logical checks
 - `Modern.js` - ES6 spread/rest operators and array reduction
 - `if/Defaultparameters.js` - Default parameter syntax
+- `if/else.js` - Conditional grading logic
