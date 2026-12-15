@@ -68,3 +68,4 @@ npm start
 - `style.css` - Base page typography and layout styles
 - `index3.html` - Interactive Node.js FSD Activity frontend
 - `indexserver.html` - Frontend UI for Node.js FSD server activity
+- `Registration.html` - Student registration form
