@@ -36,3 +36,4 @@ npm start
 - `exp1.2.js` - Button click event emitter
 - `exp1.3.js` - Timer scheduling comparison
 - `experiment1.js` - `greet` and `exit` custom events
+- `experiment2.js` - `Button` subclass extending `EventEmitter`
