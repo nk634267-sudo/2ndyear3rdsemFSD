@@ -1,3 +1,4 @@
+// assessment1/console.js: Demonstrates Node.js event loop ordering with setTimeout and setImmediate.
 console.log('Script start');
 setTimeout(() => {
     console.log('setTimeout');
