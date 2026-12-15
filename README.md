@@ -59,3 +59,4 @@ npm start
 - `revision.js` - Basic HTTP root route server
 - `server.js` - Combined EventEmitter, `fs` CRUD, HTTP API, and timer demo server
 - `server1.js` - Placeholder for server experiments
+- `dist/assessment2.js` - HTTP file storage assessment server
