@@ -1,4 +1,5 @@
- const fs = require('fs');
+// exp2.js: Asynchronous file creation and reading using the fs module.
+const fs = require('fs');
 
 fs.writeFile("example.txt", "Hello World!", (err) => {
     if (err) throw err;
