@@ -80,3 +80,7 @@ npm start
 
 - `express` (`^5.3.0`)
 - `mongoose` (`^9.13.2`)
+
+## Prerequisites
+
+- Node.js v18+ recommended
