@@ -38,3 +38,4 @@ npm start
 - `experiment1.js` - `greet` and `exit` custom events
 - `experiment2.js` - `Button` subclass extending `EventEmitter`
 - `program.js` - Microtask, macrotask, and I/O callback ordering
+- `question1.js` - `SessionManager` command event dispatcher
