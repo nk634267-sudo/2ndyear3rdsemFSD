@@ -1,3 +1,4 @@
+// exp1.1.js: Basic EventEmitter example emitting a greet event.
 const EventEmitter = require('events');
 
 const emitter = new EventEmitter();
