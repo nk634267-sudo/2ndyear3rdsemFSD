@@ -69,3 +69,4 @@ npm start
 - `index3.html` - Interactive Node.js FSD Activity frontend
 - `indexserver.html` - Frontend UI for Node.js FSD server activity
 - `Registration.html` - Student registration form
+- `text.html` - Complex HTML form with fieldset elements
