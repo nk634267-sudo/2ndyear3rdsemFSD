@@ -1,3 +1,4 @@
+// experiment2.js: EventEmitter subclass Button demonstrating custom UI event listeners.
 // Import EventEmitter class
 const EventEmitter = require('events');
 
