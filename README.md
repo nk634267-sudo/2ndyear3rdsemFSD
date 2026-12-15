@@ -24,3 +24,4 @@ npm start
 - `if/Defaultparameters.js` - Default parameter syntax
 - `if/else.js` - Conditional grading logic
 - `if/find.js` - Array `map`, `filter`, and `reduce` examples
+- `if/forloop.js` - `for` and `while` loop exercises
