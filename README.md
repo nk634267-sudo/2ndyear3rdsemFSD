@@ -28,3 +28,6 @@ npm start
 - `if/function.js` - Function declarations and expressions
 - `jewellery.js` - ESM script creating output directories
 - `script.js` - Browser heading click listener
+
+### EventEmitter & Event Loop
+- `domLikeEvents.js` - Simulated DOM events via `EventEmitter`
