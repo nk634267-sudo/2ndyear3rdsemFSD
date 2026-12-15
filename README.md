@@ -27,3 +27,4 @@ npm start
 - `if/forloop.js` - `for` and `while` loop exercises
 - `if/function.js` - Function declarations and expressions
 - `jewellery.js` - ESM script creating output directories
+- `script.js` - Browser heading click listener
