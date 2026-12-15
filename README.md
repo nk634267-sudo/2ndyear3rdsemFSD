@@ -40,3 +40,4 @@ npm start
 - `program.js` - Microtask, macrotask, and I/O callback ordering
 - `question1.js` - `SessionManager` command event dispatcher
 - `assessment1/console.js` - Event loop ordering (`setTimeout` vs `setImmediate`)
+- `assessment1/question1.js` - `SessionManager` EventEmitter class
