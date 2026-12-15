@@ -60,3 +60,4 @@ npm start
 - `server.js` - Combined EventEmitter, `fs` CRUD, HTTP API, and timer demo server
 - `server1.js` - Placeholder for server experiments
 - `dist/assessment2.js` - HTTP file storage assessment server
+- `src/studentServer.js` - Express + Mongoose student registration server
