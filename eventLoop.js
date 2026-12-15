@@ -1,3 +1,4 @@
+// eventLoop.js: Illustrates execution order across sync code, setTimeout, and setImmediate.
 console.log("1. Start");
 
 setTimeout(() => {
