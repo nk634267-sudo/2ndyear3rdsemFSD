@@ -41,3 +41,4 @@ npm start
 - `question1.js` - `SessionManager` command event dispatcher
 - `assessment1/console.js` - Event loop ordering (`setTimeout` vs `setImmediate`)
 - `assessment1/question1.js` - `SessionManager` EventEmitter class
+- `assessment1/question2.js` - Hierarchical `Element` event bubbling
