@@ -15,3 +15,8 @@ Full Stack Development (2nd Year, 3rd Semester) lab files, Node.js experiments, 
 npm install
 npm start
 ```
+
+## File Index
+
+### JavaScript & Node.js Fundamentals
+- `Basics.js` - Equality operators (`==` vs `===`), string coercion, and logical checks
