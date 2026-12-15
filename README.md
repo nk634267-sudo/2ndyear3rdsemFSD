@@ -72,3 +72,4 @@ npm start
 - `text.html` - Complex HTML form with fieldset elements
 - `src/form.html` - Student Registration System frontend
 - `javascriptrevision.html` - JavaScript fundamentals practice page
+- `practiceforexam.html` - Online Shopping Company practice layout
