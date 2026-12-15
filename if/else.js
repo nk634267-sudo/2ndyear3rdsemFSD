@@ -1,3 +1,4 @@
+// if/else.js: Conditional grading logic using if / else if / else statements.
 let marks = 75;
 
 if (marks >= 90) {
