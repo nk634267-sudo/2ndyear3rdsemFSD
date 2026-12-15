@@ -1,3 +1,4 @@
+// exp1.2.js: Simulates button click events with EventEmitter.
 const EventEmitter = require('events');
 
 const button = new EventEmitter();
