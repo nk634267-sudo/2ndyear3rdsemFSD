@@ -75,3 +75,7 @@ npm start
 - `practiceforexam.html` - Online Shopping Company practice layout
 - `if/DOM.html` - DOM button click manipulation demo
 - `if/MiniProject.html` - Interactive To-Do List mini project
+
+## Dependencies
+
+- `express` (`^5.3.0`)
