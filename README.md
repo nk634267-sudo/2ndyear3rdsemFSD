@@ -67,3 +67,4 @@ npm start
 - `index2.html` - Styled HTML page with external CSS and JS
 - `style.css` - Base page typography and layout styles
 - `index3.html` - Interactive Node.js FSD Activity frontend
+- `indexserver.html` - Frontend UI for Node.js FSD server activity
