@@ -1,5 +1,5 @@
-
-        const arr1=[1,2,3];
+// Modern.js: Demonstrates ES6 spread operator, rest parameters, and array reduction.
+const arr1=[1,2,3];
         const arr2=[4,5,6];
         const combined=[...arr1 , ...arr2];
         console.log(combined);
