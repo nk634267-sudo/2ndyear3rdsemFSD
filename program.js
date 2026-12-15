@@ -15,7 +15,7 @@ fs.readFile(__filename, () => {
     console.log('4: Inside fs.readFile callback (I/O)');
 });
 
-console.log('5: end (sync)')  
+console.log('5: end (sync)')
 console.log("1: Start (sync)");
 
 setTimeout(() => {
