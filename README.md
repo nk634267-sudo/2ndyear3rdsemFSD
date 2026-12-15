@@ -74,3 +74,4 @@ npm start
 - `javascriptrevision.html` - JavaScript fundamentals practice page
 - `practiceforexam.html` - Online Shopping Company practice layout
 - `if/DOM.html` - DOM button click manipulation demo
+- `if/MiniProject.html` - Interactive To-Do List mini project
