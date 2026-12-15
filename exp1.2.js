@@ -13,4 +13,3 @@ button.on('mouseover', () => {
 
 button.emit('click');
 button.emit('mouseover');
-
