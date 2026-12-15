@@ -33,3 +33,4 @@ npm start
 - `domLikeEvents.js` - Simulated DOM events via `EventEmitter`
 - `eventLoop.js` - Sync vs `setTimeout` vs `setImmediate` execution order
 - `exp1.1.js` - Basic `EventEmitter` greeting listener
+- `exp1.2.js` - Button click event emitter
