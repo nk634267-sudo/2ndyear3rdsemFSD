@@ -1,3 +1,4 @@
+// Basicserver.js: Minimal Node.js HTTP server responding with plain text.
 const http = require('http');
 
 const server = http.createServer((req, res) => {
