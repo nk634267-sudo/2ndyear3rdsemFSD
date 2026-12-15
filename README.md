@@ -43,3 +43,6 @@ npm start
 - `assessment1/question1.js` - `SessionManager` EventEmitter class
 - `assessment1/question2.js` - Hierarchical `Element` event bubbling
 - `assessment1/question3.js` - Script execution and timer phase order
+
+### File System (fs)
+- `exp2.js` - Async `fs.writeFile` and `fs.readFile`
