@@ -71,3 +71,4 @@ npm start
 - `Registration.html` - Student registration form
 - `text.html` - Complex HTML form with fieldset elements
 - `src/form.html` - Student Registration System frontend
+- `javascriptrevision.html` - JavaScript fundamentals practice page
