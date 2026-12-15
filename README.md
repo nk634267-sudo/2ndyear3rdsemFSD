@@ -1,3 +1,10 @@
 # 2ndyear3rdsemFSD
 
 Full Stack Development (2nd Year, 3rd Semester) lab files, Node.js experiments, Express/Mongoose practice, and HTML/CSS exercises.
+
+## Folder Structure
+
+- `assessment1/` - Event loop and EventEmitter assessment tasks
+- `dist/` - Output and file server assessment scripts
+- `if/` - JavaScript control flow, functions, arrays, and DOM exercises
+- `src/` - Express + Mongoose student registration app
