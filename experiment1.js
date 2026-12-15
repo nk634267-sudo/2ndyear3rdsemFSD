@@ -1,4 +1,4 @@
-
+// experiment1.js: EventEmitter experiment registering greet and exit listeners.
 const EventEmitter = require('events');
 const myEmitter = new EventEmitter();
 myEmitter.on('greet', (name) => {
