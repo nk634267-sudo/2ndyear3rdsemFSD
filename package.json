@@ -9,16 +9,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nk634267-sudo/Sem-3rd-FSD.git"
+    "url": "git+https://github.com/nk634267-sudo/2ndyear3rdsemFSD.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/nk634267-sudo/Sem-3rd-FSD/issues"
+    "url": "https://github.com/nk634267-sudo/2ndyear3rdsemFSD/issues"
   },
-  "homepage": "https://github.com/nk634267-sudo/Sem-3rd-FSD#readme",
+  "homepage": "https://github.com/nk634267-sudo/2ndyear3rdsemFSD#readme",
   "dependencies": {
     "express": "^5.3.0",
     "mongoose": "^9.13.2"
