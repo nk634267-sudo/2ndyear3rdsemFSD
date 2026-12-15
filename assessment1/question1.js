@@ -1,3 +1,4 @@
+// assessment1/question1.js: EventEmitter-based SessionManager handling greet and exit events.
 const EventEmitter = require('events');
 
 class SessionManager extends EventEmitter {
