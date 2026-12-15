@@ -1,4 +1,5 @@
- const http = require('http');
+// experiment3.js: HTTP server routing GET and POST requests using the WHATWG URL API.
+const http = require('http');
 
 const PORT = 3000;
 
