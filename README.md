@@ -8,3 +8,10 @@ Full Stack Development (2nd Year, 3rd Semester) lab files, Node.js experiments, 
 - `dist/` - Output and file server assessment scripts
 - `if/` - JavaScript control flow, functions, arrays, and DOM exercises
 - `src/` - Express + Mongoose student registration app
+
+## Getting Started
+
+```bash
+npm install
+npm start
+```
