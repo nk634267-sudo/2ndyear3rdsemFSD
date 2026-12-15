@@ -1,4 +1,4 @@
-
+// dist/assessment2.js: HTTP server integrating fs and path utilities for file storage.
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
