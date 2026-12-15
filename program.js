@@ -1,3 +1,4 @@
+// program.js: Demonstrates Node.js macrotasks, microtasks, and fs I/O callbacks.
 const fs = require('fs');
 
 console.log('1: start (sync)');
