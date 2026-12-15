@@ -1,3 +1,4 @@
+// assessment1/question3.js: Compares synchronous execution with setTimeout and setImmediate.
 console.log('Script start');
 
 setTimeout(() => {
