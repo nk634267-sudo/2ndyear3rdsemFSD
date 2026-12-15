@@ -31,3 +31,4 @@ npm start
 
 ### EventEmitter & Event Loop
 - `domLikeEvents.js` - Simulated DOM events via `EventEmitter`
+- `eventLoop.js` - Sync vs `setTimeout` vs `setImmediate` execution order
