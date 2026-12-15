@@ -61,3 +61,6 @@ npm start
 - `server1.js` - Placeholder for server experiments
 - `dist/assessment2.js` - HTTP file storage assessment server
 - `src/studentServer.js` - Express + Mongoose student registration server
+
+### HTML & CSS Pages
+- `index.html` - College website demo page
