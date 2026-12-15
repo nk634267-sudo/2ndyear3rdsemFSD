@@ -34,3 +34,4 @@ npm start
 - `eventLoop.js` - Sync vs `setTimeout` vs `setImmediate` execution order
 - `exp1.1.js` - Basic `EventEmitter` greeting listener
 - `exp1.2.js` - Button click event emitter
+- `exp1.3.js` - Timer scheduling comparison
