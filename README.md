@@ -66,3 +66,4 @@ npm start
 - `index.html` - College website demo page
 - `index2.html` - Styled HTML page with external CSS and JS
 - `style.css` - Base page typography and layout styles
+- `index3.html` - Interactive Node.js FSD Activity frontend
