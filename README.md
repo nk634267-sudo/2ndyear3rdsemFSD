@@ -84,3 +84,4 @@ npm start
 ## Prerequisites
 
 - Node.js v18+ recommended
+- MongoDB instance (for `src/studentServer.js`)
