@@ -1,3 +1,4 @@
+// domLikeEvents.js: Simulates DOM click and mouseover events using Node.js EventEmitter.
 const EventEmitter = require('events');
 const button = new EventEmitter();
 
