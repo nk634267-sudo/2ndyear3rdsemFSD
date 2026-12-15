@@ -48,3 +48,6 @@ npm start
 - `exp2.js` - Async `fs.writeFile` and `fs.readFile`
 - `fileCRUD.js` - Sync create, read, append, and delete operations
 - `data.txt` - Sample text file used by server/fs demos
+
+### HTTP & Express Servers
+- `Basicserver.js` - Minimal HTTP plain-text server
