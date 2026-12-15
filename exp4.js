@@ -11,7 +11,7 @@ const server = http.createServer((req, res) => {
     }
 
     else if(req.method === 'POST'){
-        let body = '';      
+        let body = '';
         req.on('data', chunk => body += chunk);
         req.on('end', () => {
             items.push(body);
