@@ -11,8 +11,14 @@
     "type": "git",
     "url": "git+https://github.com/nk634267-sudo/2ndyear3rdsemFSD.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "nodejs",
+    "express",
+    "fsd",
+    "javascript",
+    "html"
+  ],
+  "author": "nk634267-sudo",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
