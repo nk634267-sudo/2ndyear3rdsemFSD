@@ -1,3 +1,4 @@
+// question1.js: EventEmitter SessionManager triggering greet and exit commands.
 const EventEmitter = require('events');
 
 class SessionManager extends EventEmitter {
