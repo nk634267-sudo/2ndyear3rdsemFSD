@@ -1,3 +1,4 @@
+// assessment1/question2.js: EventEmitter hierarchy simulating DOM-like event bubbling.
 const EventEmitter = require('events');
 
 class Element extends EventEmitter {
