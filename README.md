@@ -79,3 +79,4 @@ npm start
 ## Dependencies
 
 - `express` (`^5.3.0`)
+- `mongoose` (`^9.13.2`)
