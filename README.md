@@ -20,3 +20,4 @@ npm start
 
 ### JavaScript & Node.js Fundamentals
 - `Basics.js` - Equality operators (`==` vs `===`), string coercion, and logical checks
+- `Modern.js` - ES6 spread/rest operators and array reduction
