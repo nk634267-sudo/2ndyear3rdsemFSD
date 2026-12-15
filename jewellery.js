@@ -1,4 +1,5 @@
- import fs from 'node:fs';
+// jewellery.js: ESM script generating project output folders in dist.
+import fs from 'node:fs';
 import path from 'node:path';
 
 const root = process.cwd();
