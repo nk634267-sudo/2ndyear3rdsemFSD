@@ -1,4 +1,4 @@
- 
+// src/studentServer.js: Express and Mongoose server for student registration.
 const express = require('express');
 const mongoose = require('mongoose');
 const path = require('path');
