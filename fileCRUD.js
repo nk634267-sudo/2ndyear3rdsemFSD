@@ -1,3 +1,4 @@
+// fileCRUD.js: Synchronous file create, read, append, and delete operations with fs.
 const fs = require('fs');
 
 fs.writeFileSync('student.txt', 'Hello, Niraj!');
