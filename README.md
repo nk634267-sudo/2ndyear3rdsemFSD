@@ -39,3 +39,4 @@ npm start
 - `experiment2.js` - `Button` subclass extending `EventEmitter`
 - `program.js` - Microtask, macrotask, and I/O callback ordering
 - `question1.js` - `SessionManager` command event dispatcher
+- `assessment1/console.js` - Event loop ordering (`setTimeout` vs `setImmediate`)
