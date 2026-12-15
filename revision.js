@@ -1,4 +1,5 @@
- const http = require("http");
+// revision.js: Basic Node.js HTTP server handling root path requests.
+const http = require("http");
 
 const server = http.createServer((req, res) => {
 
