@@ -26,3 +26,4 @@ npm start
 - `if/find.js` - Array `map`, `filter`, and `reduce` examples
 - `if/forloop.js` - `for` and `while` loop exercises
 - `if/function.js` - Function declarations and expressions
+- `jewellery.js` - ESM script creating output directories
