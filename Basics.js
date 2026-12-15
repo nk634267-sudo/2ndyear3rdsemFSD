@@ -1,4 +1,5 @@
- let a = 10;
+// Basics.js: Demonstrates loose vs strict equality, string concatenation, and logical operators.
+let a = 10;
 let b = "10";
 
 console.log(a == b);        // true
